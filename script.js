@@ -5,7 +5,7 @@ const projetos = [
     titulo: "Projeto Portfólio",
     descricao: "Meu primeiro portfólio utilizando HTML, CSS e JavaScript.",
     tecnologias: ["HTML", "CSS", "JS"],
-  link: "https://github.com/cicerodiego707-cloud/projetos-cicero"
+  link: "https://github.com/cicerodiego707-cloud/portfolio-mvp"
   },
   {
     titulo: "Landing Page",
@@ -17,7 +17,7 @@ const projetos = [
     titulo: "App Simples",
     descricao: "Aplicação simples utilizando JavaScript moderno.",
     tecnologias: ["HTML", "CSS", "JS"],
-    link: "https://github.com/cicerodiego707-cloud/projetos-cicero/commits?author=cicerodiego707-cloud"
+    link: "https://github.com/cicerodiego707-cloud/projetos-cicero"
   },
   // ✅ NOVO — Projeto Integrador
   {
